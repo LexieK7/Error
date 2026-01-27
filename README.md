@@ -36,6 +36,7 @@ We recommend Python 3.10 and Torch 2.7.0.
 conda create -n ecc_medai python=3.9
 conda activate ecc_medai
 pip install -r requirements.txt
+```
 
 
 ## 📊 Data Preparation
